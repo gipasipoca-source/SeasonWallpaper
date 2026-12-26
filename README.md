@@ -1,5 +1,5 @@
 # SeasonWallpaper
 
-## Supporto
+## Support
 
-Se questa app ti è utile e vuoi supportare il lavoro che c'è dietro, puoi [offrirmi un caffè su Ko-fi](https://ko-fi.com/simonepola). Grazie! ☕
+If you find this app useful and would like to support its development, you can [buy me a coffee on Ko-fi](https://ko-fi.com/simonepola). Thank you! ☕
